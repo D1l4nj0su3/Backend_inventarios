@@ -1,0 +1,37 @@
+[project]
+name = "pos-multisede-backend"
+version = "0.1.0"
+description = "Backend FastAPI Mini-SaaS POS Multisede V3.4 (PostgreSQL + offline-first sync)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "gunicorn>=23.0.0",
+    "sqlalchemy[asyncio]>=2.0.36",
+    "asyncpg>=0.30.0",
+    "alembic>=1.14.0",
+    "pydantic[email]>=2.10.0",
+    "pydantic-settings>=2.6.0",
+    "pwdlib[argon2]>=0.2.1",
+    "pyjwt>=2.10.0",
+    "httpx>=0.28.0",
+    "beautifulsoup4>=4.12.3",
+    "pillow>=11.0.0",
+    "apscheduler>=3.10.4",
+    "python-multipart>=0.0.17",
+    "google-auth>=2.36.0",
+    "requests>=2.32.0",
+    "tzdata>=2024.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.4",
+    "pytest-asyncio>=0.24.0",
+    "aiosqlite>=0.20.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]

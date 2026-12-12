@@ -1,0 +1,19 @@
+# Dependencias de produccion para deploy nativo en Render (sin Docker)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+gunicorn>=23.0.0
+sqlalchemy[asyncio]>=2.0.36
+asyncpg>=0.30.0
+alembic>=1.14.0
+pydantic[email]>=2.10.0
+pydantic-settings>=2.6.0
+pwdlib[argon2]>=0.2.1
+pyjwt>=2.10.0
+httpx>=0.28.0
+beautifulsoup4>=4.12.3
+pillow>=11.0.0
+apscheduler>=3.10.4
+python-multipart>=0.0.17
+google-auth>=2.36.0
+requests>=2.32.0
+tzdata>=2024.2
